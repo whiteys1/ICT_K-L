@@ -93,7 +93,7 @@ main {
 
 .hero {
   display: grid;
-  grid-template-columns: 200px 1fr;
+  grid-template-columns: 230px 1fr;
   gap: 24px;
   align-items: center;
   padding: 20px 28px;
@@ -353,7 +353,7 @@ h1 {
 }
 
 .summary-diagram img {
-  max-height: 210px;
+  max-height: 280px;
   object-fit: contain;
 }
 
@@ -534,7 +534,7 @@ h1 {
   }
 
   .summary-diagram img {
-    max-height: 220px;
+    max-height: 260px;
   }
 }
 
